@@ -1,3 +1,5 @@
+//  Isi materi
+
 ========== Untuk print di command ==========
 console.log(nama variabel)
 

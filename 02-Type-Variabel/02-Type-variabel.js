@@ -1,3 +1,5 @@
+// Type variabel adalah jenis variabel yang digunakan untuk menyimpan nilai dalam program. Dalam JavaScript, terdapat tiga jenis variabel utama yaitu let, const, dan var. Berikut adalah contoh penggunaan masing-masing jenis variabel:
+
 // Syntax type variabel let
 let nama = "said";
 console.log('nama saya adalah', nama); 

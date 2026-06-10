@@ -1,3 +1,5 @@
+// Type data adalah jenis data yang digunakan untuk menyimpan nilai dalam variabel seperti string, number, array, object, boolean, null, dan undefined. Setiap jenis data memiliki karakteristik dan kegunaan yang berbeda dalam pemrograman JavaScript. Berikut adalah contoh penggunaan berbagai jenis type data dalam JavaScript:
+
 // Syntax type data string
 let nama = "said";
 let alamat = "Jl. Sungai Lulut KM. 7";
