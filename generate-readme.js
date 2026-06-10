@@ -11,7 +11,7 @@ const files = fs.readdirSync(__dirname);
 // Filter cuma folder materi aja
 const materiFolders = files.filter(file => {
     const isDirectory = fs.statSync(path.join(__dirname, file)).isDirectory();
-    return isDirectory && !file.startsWith('.') && file !== 'node_modules';
+    return isDirectory && !file.startsWith('.') && file !== 'node_modules' && file !== '#Materi';
 });
 
 if (materiFolders.length === 0) {
