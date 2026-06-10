@@ -1,0 +1,16 @@
+========== Untuk print di command ==========
+console.log(nama variabel)
+
+========== Jenis-jenis Type data di JavaScript ==========
+String --> "Hallo"
+Number --> 123, 3.14
+Array --> [1, 2, 3], ["a", "b", "c"]
+Object --> { nama: "Said", umur: 25 }
+Boolean --> true & false
+Null --> null
+Undefined --> undefined alias tidak terdefinisi atau belum diisi
+
+========== 3 Jenis Variabel di JavaScript ==========
+var --> Variabel lama (tidak disarankan digunakan)
+let --> Variabel modern (disarankan digunakan karna lebih fleksibel)
+const --> Variabel yang nilainya TETAP (tidak bisa diubah nilainya setelah diinisialisasi)
