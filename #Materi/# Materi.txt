@@ -1,18 +1,37 @@
 //  Isi materi
 
 ========== Untuk print di command ==========
-console.log(nama variabel)
+    console.log(nama variabel)
 
 ========== Jenis-jenis Type data di JavaScript ==========
-String --> "Hallo"
-Number --> 123, 3.14
-Array --> [1, 2, 3], ["a", "b", "c"]
-Object --> { nama: "Said", umur: 25 }
-Boolean --> true & false
-Null --> null
-Undefined --> undefined alias tidak terdefinisi atau belum diisi
+    String --> "Hallo"
+    Number --> 123, 3.14
+    Array --> [1, 2, 3], ["a", "b", "c"]
+    Object --> { nama: "Said", umur: 25 }
+    Boolean --> true & false
+    Null --> null
+    Undefined --> undefined alias tidak terdefinisi atau belum diisi
 
 ========== 3 Jenis Variabel di JavaScript ==========
-var --> Variabel lama (tidak disarankan digunakan)
-let --> Variabel modern (disarankan digunakan karna lebih fleksibel)
-const --> Variabel yang nilainya TETAP (tidak bisa diubah nilainya setelah diinisialisasi)
+    var --> Variabel lama (tidak disarankan digunakan)
+    let --> Variabel modern (disarankan digunakan karna lebih fleksibel)
+    const --> Variabel yang nilainya TETAP (tidak bisa diubah nilainya setelah diinisialisasi)
+
+========== Jenis-Jenis Perulangan ==========
+/* Perulangan for
+    Perulangan yang digunakan ketika jumlah perulangannya sudah diketahui secara pasti sebelum kode dijalankan. Perulangan ini mengandalkan tiga statement utama dalam satu baris: inisialisasi variabel, kondisi, dan increment/decrement.
+    statement 1: Inisialisasi Variabel yang ingin di looping
+    statement 2: Kondisi
+    statement 3: increment i++ // decrement i--
+/* Perulangan while
+    Perulangan yang digunakan ketika jumlah perulangannya belum diketahui pasti, dan kodenya akan terus berjalan selama kondisi yang ditentukan bernilai benar (true). Pengecekan kondisi dilakukan di awal, sehingga jika kondisi langsung salah sejak awal, kode di dalamnya tidak akan pernah berjalan sama sekali.
+/* Perulangan do ... while
+    Perulangan yang pasti menjalankan blok kodenya minimal satu kali, baru kemudian melakukan pengecekan kondisi di akhir. Berbeda dengan while, perulangan ini mengeksekusi perintah terlebih dahulu sebelum peduli apakah kondisinya benar atau salah.
+    Dan jika kondisinya salah, maka perulangan ini hanya mengeksekusi satu kali perintah 
+/* Perulangan for ... of
+    Perulangan modern yang khusus digunakan untuk mengambil atau mengiterasi nilai (value) dari objek yang bisa diulang, seperti Array. Perulangan ini sangat praktis karena kita tidak perlu lagi memikirkan indeks atau panjang dari array tersebut.
+/* Perulangan for ... in
+    Perulangan yang digunakan untuk mengambil Property Key (Kunci) atau Indeks dari sebuah data kelompok, bukan mengambil nilainya langsung.
+    NOTE:
+    Jika digunakan pada Object, ia akan mengambil nama propertinya (seperti nama, nim, jurusan). Jika dipaksakan pada Array, ia akan mengambil nomor indeksnya (0, 1, 2) dalam bentuk teks.
+
